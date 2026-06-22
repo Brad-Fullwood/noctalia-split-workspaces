@@ -1,0 +1,28 @@
+{
+  "id": "split-workspaces",
+  "name": "Split Workspaces",
+  "version": "1.0.0",
+  "minNoctaliaVersion": "4.5.0",
+  "author": "Brad-Fullwood",
+  "license": "MIT",
+  "repository": "https://github.com/Brad-Fullwood/noctalia-split-workspaces",
+  "description": "Per-monitor workspace indicator: each monitor's bar numbers its own workspaces 1..N. Pairs with Hyprland's split-monitor-workspaces so every screen starts at 1.",
+  "tags": [
+    "Bar"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "metadata": {
+    "labelMode": "index",
+    "fontWeight": "bold",
+    "hideUnoccupied": false,
+    "characterCount": 2,
+    "pillSize": 0.6,
+    "showLabelsOnlyWhenOccupied": true,
+    "focusedColor": "primary",
+    "occupiedColor": "secondary",
+    "emptyColor": "secondary",
+    "enableScrollWheel": true
+  }
+}
