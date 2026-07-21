@@ -1,7 +1,7 @@
 {
   "id": "split-workspaces",
   "name": "Split Workspaces",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minNoctaliaVersion": "4.5.0",
   "author": "Brad-Fullwood",
   "license": "MIT",
@@ -11,9 +11,18 @@
     "Bar"
   ],
   "entryPoints": {
-    "barWidget": "BarWidget.qml"
+    "barWidget": "BarWidget.qml",
+    "settings": "Settings.qml"
   },
   "metadata": {
+    "defaultSettings": {
+      "enableScrollWheel": true,
+      "reverseScroll": false,
+      "wrapScroll": false,
+      "showWindowPreviews": true,
+      "liveWindowPreviews": false,
+      "previewDelay": 300
+    },
     "labelMode": "index",
     "fontWeight": "bold",
     "hideUnoccupied": false,
@@ -23,6 +32,7 @@
     "focusedColor": "primary",
     "occupiedColor": "secondary",
     "emptyColor": "secondary",
-    "enableScrollWheel": true
+    "enableScrollWheel": true,
+    "showWindowPreviews": true
   }
 }
