@@ -1,6 +1,6 @@
 # Split Workspaces
 
-A [noctalia](https://github.com/noctalia-dev/noctalia-shell) bar plugin that gives
+A Noctalia v4 (Qt/QML) bar plugin that gives
 each monitor its **own workspace numbering, starting at 1**.
 
 It includes the bar widget plus an optional Hyprland integration module built on
@@ -36,7 +36,9 @@ No noctalia system files are patched, so updates do not overwrite it.
 
 ## Requirements
 
-- noctalia-shell ≥ 4.5.0
+- Noctalia v4, version 4.5.0 or later within the v4 series (Quickshell-based shell).
+  The native Noctalia v5 is not compatible with QML plugins; see the
+  [upstream v5 announcement](https://noctalia.dev/blog/announcing-noctalia-v5).
 - Hyprland (the bundled integration targets the Lua configuration API in 0.55+).
 - [split-monitor-workspaces](https://github.com/Duckonaut/split-monitor-workspaces)
   for the optional Hyprland integration, or another setup where each monitor
@@ -44,7 +46,7 @@ No noctalia system files are patched, so updates do not overwrite it.
 
 ## Install
 
-Clone into your noctalia plugins directory:
+These installation steps apply to Noctalia v4 only. Clone into your noctalia plugins directory:
 
 ```sh
 git clone https://github.com/Brad-Fullwood/noctalia-split-workspaces \
